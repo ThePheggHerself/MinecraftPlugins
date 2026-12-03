@@ -26,7 +26,7 @@ public class UpdateTablist {
             plr.playerListName(comp);
 
             comp = Component.text()
-                    .append(Component.text("Nina's funny little SMP").color(NamedTextColor.AQUA))
+                    .append(Component.text("MeowMeowMeowMeow").color(NamedTextColor.AQUA))
                     //.append(Component.text("\nCurrent server: ").color(NamedTextColor.GRAY))
                     //.append(Component.text(ModBox.Instance.getConfig().get("server-name").toString()).color(NamedTextColor.GREEN))
                     .append(Component.text("\nCurrent players: ").color(NamedTextColor.GRAY))

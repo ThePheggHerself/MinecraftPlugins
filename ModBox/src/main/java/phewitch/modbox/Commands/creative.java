@@ -12,7 +12,7 @@ public class creative extends CustomCommand {
         super(name);
     }
 
-    @Override
+    //@Override
     public boolean onCommand(@NotNull CommandSender sender, @NotNull Command command, @NotNull String label, @NotNull String[] args) {
         ((Player)sender).setGameMode(GameMode.CREATIVE);
         return true;

@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'PheWitch'
-version = '1.1'
+version = '1.2'
 
 repositories {
     mavenCentral()
@@ -15,28 +15,29 @@ repositories {
         name = 'sonatype'
         url = 'https://oss.sonatype.org/content/groups/public/'
     }
-    maven { url "https://repo.dmulloy2.net/repository/public/" }
+    maven {
+        url = "https://repo.dmulloy2.net/repository/public/"
+    }
     flatDir {
         dirs("libs")
     }
 }
 
-libsDirName = '../Server/plugins'
+//libsDirName = '../Server/plugins'
 
 dependencies {
     implementation 'com.mysql:mysql-connector-j:8.3.0'
 
-    compileOnly 'com.comphenix.protocol:ProtocolLib:5.1.0'
-    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    compileOnly 'net.dmulloy2:ProtocolLib:5.4.0'
+    compileOnly("io.papermc.paper:paper-api:26.2.build.+")
     compileOnly 'net.luckperms:api:5.4'
-    compileOnly 'net.playavalon:MythicDungeons-2.0.1-SNAPSHOT:2.0.1-SNAPSHOT'
 
 
     compileOnly 'com.velocitypowered:velocity-api:3.3.0-SNAPSHOT'
     annotationProcessor 'com.velocitypowered:velocity-api:3.3.0-SNAPSHOT'
 }
 
-def targetJavaVersion = 21
+def targetJavaVersion = 26
 java {
     def javaVersion = JavaVersion.toVersion(targetJavaVersion)
     sourceCompatibility = javaVersion

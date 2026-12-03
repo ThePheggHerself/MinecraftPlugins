@@ -6,7 +6,6 @@ import com.destroystokyo.paper.MaterialSetTag;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
 import net.luckperms.api.LuckPerms;
-import net.playavalon.mythicdungeons.api.MythicDungeonsService;
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.MusicInstrument;
@@ -128,7 +127,6 @@ public final class ModBox extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new JoiningAndLeaving(), this);
         getServer().getPluginManager().registerEvents(new ChatNotifications(), this);
         getServer().getPluginManager().registerEvents(new CommandEventListener(), this);
-        getServer().getPluginManager().registerEvents(new PortalEvents(), this);
         getServer().getPluginManager().registerEvents(new HardcoreEventListeners(), this);
         getServer().getPluginManager().registerEvents(new EntitySpawningEvent(), this);
 

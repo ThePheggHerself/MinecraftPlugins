@@ -44,6 +44,8 @@ public class ChatNotifications implements Listener {
 
         Bukkit.getServer().broadcast(msg);
 
+        event.message(msg);
+
         prefix = PlayerData.getPrefixComponent(player, metadata, true);
 
         msg = Component.text()
